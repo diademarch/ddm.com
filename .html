@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diadem Global Concepts</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins&display=swap" rel="stylesheet">
+
+  <style>
+  :root {
+    --royal-blue: #0B3D91;
+    --gold: #D4AF37;
+    --tech-cyan: #2EC4FF;
+    --light-bg: #F4F7FB;
+    --dark-text: #0A1A2F;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f4f7fb, #e1ebf5);
+    color: var(--dark-text);
+  }
+
+  h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  /* HEADER */
+  header {
+    background: linear-gradient(
+      90deg,
+      var(--royal-blue),
+      #062c6f
+    );
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 4px solid var(--gold);
+  }
+
+  header h1 {
+    font-size: 2.7rem;
+    letter-spacing: 1px;
+  }
+
+  header p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    color: #dce6ff;
+  }
+
+  /* NAV */
+  nav {
+    background: #071f4a;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    color: white;
+    padding: 15px 25px;
+    font-weight: 600;
+    position: relative;
+  }
+
+  nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 3px;
+    width: 0;
+    background: var(--tech-cyan);
+    transition: 0.3s;
+  }
+
+  nav a:hover::after {
+    width: 100%;
+  }
+
+  /* HERO */
+  .hero {
+    background:
+      linear-gradient(rgba(11,61,145,0.85), rgba(5,30,80,0.9)),
+      url('hero-banner.jpg');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 120px 20px;
+  }
+
+  .hero h2 {
+    font-size: 2.6rem;
+    margin-bottom: 15px;
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #e0ebff;
+  }
+
+  .hero a {
+    background: linear-gradient(135deg, var(--gold), #f0c75e);
+    color: var(--royal-blue);
+    padding: 15px 34px;
+    border-radius: 30px;
+    font-weight: 700;
+    box-shadow: 0 0 15px rgba(212,175,55,0.6);
+  }
+
+  .hero a:hover {
+    box-shadow: 0 0 25px rgba(46,196,255,0.7);
+  }
+
+  section {
+    padding: 65px 20px;
+    text-align: center;
+  }
+
+  /* SERVICES */
+  .services {
+    background: linear-gradient(135deg, white, #eef4ff);
+  }
+
+  .service-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 40px;
+  }
+
+  .service-card {
+    background: white;
+    width: 280px;
+    margin: 15px;
+    padding: 22px;
+    border-radius: 12px;
+    border-top: 4px solid var(--gold);
+    box-shadow: 0 10px 25px rgba(11,61,145,0.15);
+    transition: 0.3s;
+  }
+
+  .service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(46,196,255,0.25);
+  }
+
+  .service-card h3 {
+    color: var(--royal-blue);
+    margin-bottom: 10px;
+  }
+
+  /* ORDER */
+  .order {
+    background: linear-gradient(
+      135deg,
+      var(--royal-blue),
+      #041a40
+    );
+    color: white;
+  }
+
+  .order form {
+    max-width: 520px;
+    margin: auto;
+    text-align: left;
+    margin-top: 30px;
+  }
+
+  .order input,
+  .order select,
+  .order textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: none;
+  }
+
+  .order input:focus,
+  .order select:focus,
+  .order textarea:focus {
+    outline: 2px solid var(--tech-cyan);
+  }
+
+  .order button {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, var(--gold), #f1c75b);
+    color: var(--royal-blue);
+    border: none;
+    font-weight: 700;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 12px;
+  }
+
+  .order button:hover {
+    box-shadow: 0 0 20px rgba(46,196,255,0.6);
+  }
+
+  /* FOOTER */
+  footer {
+    background: #041a40;
+    color: #cbd7ff;
+    text-align: center;
+    padding: 25px;
+    border-top: 3px solid var(--gold);
+  }
+
+  @media (max-width: 768px) {
+    .service-card {
+      width: 90%;
+    }
+  }
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>Diadem Global Concepts</h1>
+  <p>Printing • Photocopy • Passport Photos • Graphics Design</p>
+</header>
+
+<nav>
+  <a href="#services">Services</a>
+  <a href="#order">Order</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#about">About</a>
+</nav>
+
+<section class="hero">
+  <h2>Fast & Affordable Student Services</h2>
+  <p>Assignments, printing, passport photos & more — all in one place.</p>
+  <a href="#order">Place Your Order</a>
+</section>
+
+<section class="services" id="services">
+  <h2>Our Services</h2>
+
+  <div class="service-grid">
+    <div class="service-card">
+      <img src="printing.jpg">
+      <h3>Photocopy & Printing</h3>
+      <p>Clean, fast and affordable printing.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="assignment.jpg">
+      <h3>Assignment Typesetting</h3>
+      <p>Professional academic formatting.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="graphics.jpg">
+      <h3>Graphics Design</h3>
+      <p>Flyers, posters & digital designs.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="passport.jpg">
+      <h3>Passport Photographs</h3>
+      <p>High-quality passport photo printing.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="others.jpg">
+      <h3>Others</h3>
+      <p>Any other related academic or printing services.</p>
+    </div>
+  </div>
+</section>
+
+<section class="order" id="order">
+  <h2>Place Your Order</h2>
+
+  <form>
+    <input type="text" placeholder="Full Name" required>
+    <input type="text" placeholder="Student ID (Optional)">
+
+    <select required>
+      <option value="">Select Department</option>
+      <option>Science</option>
+      <option>Art</option>
+      <option>Commercial</option>
+    </select>
+
+    <select required>
+      <option value="">Select Level</option>
+      <option>100 Level</option>
+      <option>200 Level</option>
+      <option>300 Level</option>
+      <option>400 Level</option>
+    </select>
+
+    <input type="text" placeholder="Course" required>
+
+    <select required>
+      <option value="">Select Service</option>
+      <option>Photocopy & Printing</option>
+      <option>Assignment Typesetting</option>
+      <option>Graphics Design</option>
+      <option>Passport Photograph</option>
+      <option>Others</option>
+    </select>
+
+    <input type="file" required>
+    <textarea rows="4" placeholder="Additional Instructions / Deadline"></textarea>
+
+    <button type="submit">Submit Order</button>
+  </form>
+
+  <p style="margin-top:20px;">
+    Or WhatsApp us:
+    <a href="https://wa.me/234XXXXXXXXXX" target="_blank" style="color:#D4AF37;">
+      Click to Chat
+    </a>
+  </p>
+</section>
+
+<section class="portfolio" id="portfolio">
+  <h2>Our Work</h2>
+  <div class="portfolio-gallery">
+    <img src="portfolio1.jpg">
+    <img src="portfolio2.jpg">
+    <img src="portfolio3.jpg">
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>About Us</h2>
+  <p>
+    Diadem Global Concepts is a student-focused business center offering fast,
+    affordable and professional academic services.
+  </p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Diadem Global Concepts</p>
+</footer>
+
+</body>
+</html>
